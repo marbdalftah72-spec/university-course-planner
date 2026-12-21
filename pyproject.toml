@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "university-course-planner"
+version = "0.1.0"
+description = "University course planning: catalogs, prerequisites, degree audits, multi-term plans, GPA forecasting, and reports. Standard library only."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ammar" }]
+dependencies = []
+
+[project.scripts]
+course-planner = "course_planner.cli:main"
+
+[tool.setuptools]
+packages = ["course_planner"]
